@@ -1,14 +1,14 @@
-# 🩺 EKG Sinyalleri ile İskemik Kalp Hastalığı (IHD) Tespiti
+# EKG Sinyalleri ile İskemik Kalp Hastalığı (IHD) Tespiti
 
 Bu proje, 12 kanallı EKG sinyallerini kullanarak **İskemik Kalp Hastalığı (IHD)**'nın erken tespiti için makine öğrenimi ve derin öğrenme modellerinin karşılaştırılmalı analizini sunmaktadır.
 
-## 🎯 Proje Hedefi
+## Proje Hedefi
 
 Elektrokardiyografi (EKG) sinyallerinden elde edilen veriler üzerinde ön işleme ve özellik çıkarma adımları uygulayarak, hastaların iskemik olup olmadığını (**İskemik: 1** / **Normal: 0**) yüksek doğrulukla sınıflandırabilen bir model geliştirmek ve farklı modelleme yaklaşımlarını (geleneksel ML vs. DL) kıyaslamaktır.
 
 ---
 
-## 📊 Veri Seti
+## Veri Seti
 
 * **Kaynak:** Kaggle - [Ischemia Dataset](https://www.kaggle.com/datasets/bjoernjostein/ischemia-dataset/data).
 * **İçerik:** Her kayıt, hastaya ait **12 kanallı EKG** sinyallerini (.mat dosyaları) ve tanı kodlarını (.hea dosyaları) içerir.
@@ -21,7 +21,7 @@ Elektrokardiyografi (EKG) sinyallerinden elde edilen veriler üzerinde ön işle
 
 ---
 
-## 🛠️ Yöntem
+## Yöntem
 
 ### 1. Ön İşleme
 
@@ -79,7 +79,7 @@ Her 5 saniyelik EKG segmentinden, zaman ve frekans alanlarını kapsayan toplam 
 
 ---
 
-## 📈 Modellerin Karşılaştırılması
+## Modellerin Karşılaştırılması
 
 | Model | Veri Girişi | Accuracy | ROC AUC |
 | :--- | :--- | :---: | :---: |
